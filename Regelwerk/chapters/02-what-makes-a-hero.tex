@@ -55,45 +55,7 @@ Fertigkeiten beschreiben, was ein Held gelernt, geübt oder trainiert hat. Währ
 
 Jede Fertigkeit gehört zu einer Kategorie und baut auf zwei Attributen auf. Diese beiden Attribute beschreiben, welche natürlichen Eigenschaften für die Fertigkeit besonders wichtig sind.
 
-\subsection{Die zwölf Fertigkeiten}
-
-Die Fertigkeiten sind in vier Kategorien eingeteilt: Kämpfen, Abenteuer, Ideen und Miteinander.
-
-\subsubsection{Kategorie: Kämpfen}
-
-\begin{hptable}{L{2.3cm} L{2.2cm} Y}
-\textbf{Fertigkeit} & \textbf{Attribute} & \textbf{Bedeutung} \\
-Schlagen & MUT + KRA & Nahkampfangriffe mit Waffen oder bloßer Kraft. Schlagen wird verwendet, wenn ein Held einen Gegner direkt vor sich angreift, mit Kraft zupackt oder eine Gefahr körperlich überwinden will. \\
-Schießen & GEW + FIN & Fernkampfangriffe mit Bogen, Schleuder, Wurfwaffen oder ähnlichen Waffen. Schießen steht für ruhige Hände, Zielgenauigkeit und schnelle Reaktion. \\
-Zaubern & INT + CHA & Magische Handlungen, Zauberangriffe und das Formen übernatürlicher Kräfte. Zaubern verbindet Gespür für Magie mit innerer Ausstrahlung und Willenskraft. \\
-\end{hptable}
-
-\subsubsection{Kategorie: Abenteuer}
-
-\begin{hptable}{L{2.3cm} L{2.2cm} Y}
-\textbf{Fertigkeit} & \textbf{Attribute} & \textbf{Bedeutung} \\
-Turnen & GEW + KRA & Klettern, Springen, Balancieren, Rennen und körperliche Bewegungsaktionen. Turnen wird verwendet, wenn Bewegung, Körperspannung und Kraft zusammenkommen. \\
-Schleichen & GEW + INT & Sich leise bewegen, verstecken, ungesehen bleiben oder unauffällig handeln. Schleichen verbindet Beweglichkeit mit Aufmerksamkeit und Gespür für den richtigen Moment. \\
-Suchen & KLU + INT & Dinge entdecken, Spuren lesen, Hinweise finden oder versteckte Einzelheiten bemerken. Suchen verbindet genaues Beobachten mit klugem Schlussfolgern. \\
-\end{hptable}
-
-\subsubsection{Kategorie: Ideen}
-
-\begin{hptable}{L{2.3cm} L{2.2cm} Y}
-\textbf{Fertigkeit} & \textbf{Attribute} & \textbf{Bedeutung} \\
-Basteln & FIN + KLU & Dinge reparieren, bauen, umbauen oder Mechanismen verstehen. Basteln verbindet geschickte Hände mit technischem Denken. \\
-Herausfinden & KLU + INT & Rätsel lösen, Zusammenhänge erkennen, Informationen auswerten und Schlussfolgerungen ziehen. Herausfinden verbindet Wissen mit Aufmerksamkeit und Intuition. \\
-Natur & KLU + KON & Tiere, Pflanzen, Wetter, Gelände und Wildnis verstehen. Natur hilft, draußen zurechtzukommen, Gefahren einzuschätzen und Lebewesen zu erkennen. \\
-\end{hptable}
-
-\subsubsection{Kategorie: Miteinander}
-
-\begin{hptable}{L{2.3cm} L{2.2cm} Y}
-\textbf{Fertigkeit} & \textbf{Attribute} & \textbf{Bedeutung} \\
-Heilen & MUT + KLU & Wunden versorgen, Krankheiten erkennen, Schmerzen lindern oder in gefährlichen Situationen ruhig helfen. Heilen braucht Wissen und den Mut, entschlossen zu handeln. \\
-Überreden & INT + CHA & Andere beeinflussen, beruhigen, verhandeln, führen oder Mut machen. Überreden verbindet Ausstrahlung mit Gespür für andere. \\
-Vorführen & CHA + FIN & Auftreten, musizieren, erzählen, kunstfertig präsentieren oder andere durch Können beeindrucken. Vorführen verbindet Wirkung auf andere mit Übung und Präzision. \\
-\end{hptable}
+Die Fertigkeiten, ihre Kategorien und die zugehörigen Attribute findet ihr in eurem Modul.
 
 \subsection{Fertigkeitswerte}
 
@@ -137,7 +99,7 @@ Die genauen Regeln für Schaden, Schilde, Ausweichen und Kampfunfähigkeit stehe
 
 Mana (\manaGain/\manaLoss) zeigt, wie viel magische Kraft einem Helden zur Verfügung steht. Der gelbe Tropfen steht für den Manavorrat und die Regeneration, der blaue Tropfen für Mana-Kosten. Mana wird vor allem für Zauber verwendet.
 
-Jeder Held besitzt einen Manavorrat. Dieser gibt an, wie viel Mana ein Held höchstens besitzen kann. Die Höhe des Manavorrats hängt vom Charisma des Helden ab.
+Spielt ihr mit Magie, besitzt jeder Held einen Manavorrat. Er gibt an, wie viel Mana ein Held höchstens besitzen kann.
 
 \begin{kurzregel}[title=Manavorrat berechnen]
 \textbf{Manavorrat} $= 2 \times \mathrm{CHA}$
@@ -149,15 +111,7 @@ Ein Held mit CHA 3 besitzt $2 \times 3 = 6$ Mana.
 
 Talente und andere Effekte können den Manavorrat eines Helden erhöhen oder verringern.
 
-\begin{kurzregel}[title=Magiebegabt]
-Das Talent \emph{Magiebegabt} erhöht den maximalen Manavorrat dauerhaft um 6 Mana.
-\end{kurzregel}
-
-\begin{beispiel}[title=Beispiel]
-Ein Held mit CHA 3 und dem Talent \emph{Magiebegabt} besitzt $(2 \times 3) + 6 = 12$ Mana.
-\end{beispiel}
-
-Erst mit dem Talent \emph{Magiebegabt} kann ein Held sein Mana verwenden, um Zauber zu erlernen und zu wirken.
+Das Modul legt fest, wer Zauber erlernen und wirken darf. Ein Manavorrat allein genügt dafür nicht.
 
 Sinkt der Manavorrat eines Helden unter sein aktuelles Mana, wird sein aktuelles Mana sofort auf den neuen Manavorrat reduziert.
 
@@ -202,14 +156,7 @@ Es gibt zwei Arten von Talenten:
 
 Allgemeine Talente beschreiben besondere Fähigkeiten und Eigenschaften eines Helden. Sie sind nicht an eine bestimmte Aufgabe innerhalb der Gruppe gebunden. Sie können beispielsweise den Umgang mit Magie ermöglichen, körperliche Fähigkeiten verbessern oder neue Möglichkeiten innerhalb und außerhalb eines Kampfes eröffnen.
 
-Rollentalente helfen einem Helden dabei, eine bestimmte Aufgabe innerhalb seiner Gruppe zu übernehmen. Jedes Rollentalent gehört zu einer von vier Rollen:
-
-\begin{itemize}
-\item Draufgänger,
-\item Verteidiger,
-\item Anführer,
-\item Taktiker.
-\end{itemize}
+Rollentalente helfen einem Helden dabei, eine bestimmte Aufgabe innerhalb seiner Gruppe zu übernehmen. Die Rollen findet ihr in eurem Modul.
 
 Ein Held kann allgemeine Talente und Rollentalente frei miteinander kombinieren. Er kann sich bei seinen Rollentalenten auf eine Rolle konzentrieren oder Talente aus mehreren Rollen erlernen.
 

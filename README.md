@@ -13,9 +13,16 @@ Das aktuelle Regelwerk kann direkt im Browser geöffnet werden:
 
 **[Heldenpfade-Regelwerk als PDF öffnen](https://mtilsner.github.io/heldenpfade/Heldenpfade-Regelwerk.pdf)**
 
+Für eine Spielrunde braucht ihr das Grundregelwerk und ein Modul.
+
+- [Die Schwarze Katze](https://mtilsner.github.io/heldenpfade/Die-Schwarze-Katze.pdf)
+- [Die Sturmfelsakademie](https://mtilsner.github.io/heldenpfade/Die-Sturmfelsakademie.pdf)
+
+Die beiden Module nutzen vorläufig gemeinsame Spieltestinhalte. Magie ist optional. Ein Modul kann die Begriffe ändern und abweichende Regeln ausdrücklich festlegen.
+
 Dauerhaft archivierte Fassungen stehen unter [GitHub Releases](https://github.com/mtilsner/heldenpfade/releases) bereit. Die PDF wird automatisch aus den LaTeX-Quellen erzeugt und nicht im Repository versioniert.
 
-Für jeden Pull Request mit Änderungen am Regelwerk wird eine eigene PDF-Vorschau gebaut. Den zugehörigen Link hinterlegt GitHub Actions automatisch im Pull Request.
+Für jeden Pull Request mit Änderungen am Regelwerk wird eine Vorschau aller drei PDFs gebaut. Den zugehörigen Link hinterlegt GitHub Actions automatisch im Pull Request.
 
 ## Projektstatus
 
@@ -51,10 +58,18 @@ Die veröffentlichte PDF zeigt ihre Versionsnummer und das Veröffentlichungsdat
 Regelwerk/
 ├── chapters/       # Kapitel des Regelwerks
 ├── appendices/     # Anhänge und Nachschlagewerke
+├── module/
+│   ├── die-schwarze-katze/
+│   ├── die-sturmfelsakademie/
+│   └── spieltest/   # gemeinsam genutzte Inhalte
+├── die-schwarze-katze.tex
+├── die-sturmfelsakademie.tex
 ├── assets/         # Bilder, Symbole und weitere Gestaltungselemente
 ├── build/          # Lokale Build-Ausgabe; wird nicht versioniert
 └── main.tex        # Einstiegspunkt des Regelwerks
 ```
+
+Die drei Einstiegspunkte werden aus Regelwerk/ gebaut. Für einen eigenen Modulkatalog die jeweilige Datei unter module/<modul>/ anlegen und im Einstiegspunkt dieses Moduls anstelle der Spieltestdatei einbinden.
 
 ## Entwicklung
 
