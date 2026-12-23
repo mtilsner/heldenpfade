@@ -1,0 +1,45 @@
+\documentclass[11pt,a4paper,oneside]{book}
+
+\usepackage{heldenpfade}
+
+\newcommand{\HPDocumentVersion}{unveröffentlicht}
+\newcommand{\HPDocumentDate}{ohne Veröffentlichungsdatum}
+\newcommand{\HPDocumentStatus}{Version}
+\IfFileExists{shared/version-info.generated.tex}{%
+  \input{shared/version-info.generated.tex}%
+}{}
+
+\title{Heldenpfade}
+\author{}
+\date{}
+
+\begin{document}
+
+\frontmatter
+\begin{titlepage}
+  \centering
+  \vspace*{0.22\textheight}
+  {\Huge\bfseries Heldenpfade\par}
+  {\Large Modul\par}\bigskip
+  {\LARGE Die Schwarze Katze\par}
+  {\large Spieltestfassung\par}
+  \vfill
+  {\small
+    \HPDocumentStatus{} \HPDocumentVersion\par
+    \vspace{0.35em}
+    \HPDocumentDate\par
+  }
+\end{titlepage}
+\tableofcontents
+
+\mainmatter
+\input{module/die-schwarze-katze/einstieg}
+\input{module/spieltest/heldenwahl}
+\appendix
+\input{module/spieltest/01-equipment}
+\input{module/spieltest/02-spells}
+\input{module/spieltest/03-talents}
+\input{module/spieltest/05-example-heroes}
+\input{module/spieltest/kiera}
+\input{module/spieltest/06-enemy-almanac}
+\end{document}

@@ -252,13 +252,18 @@ jobs:
       - name: LaTeX kompilieren
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: main.tex
+          root_file: |
+            main.tex
+            die-schwarze-katze.tex
+            die-sturmfelsakademie.tex
           working_directory: Regelwerk
           args: -pdf -file-line-error -halt-on-error -interaction=nonstopmode
 
       - name: PDF für Veröffentlichung vorbereiten
         run: |
           mkdir -p publish
+          cp Regelwerk/die-schwarze-katze.pdf publish/Die-Schwarze-Katze.pdf
+          cp Regelwerk/die-sturmfelsakademie.pdf publish/Die-Sturmfelsakademie.pdf
           if [[ "${GITHUB_EVENT_NAME}" == "pull_request" ]]; then
             cp Regelwerk/main.pdf "publish/Heldenpfade-Regelwerk-PR-${{ github.event.pull_request.number }}.pdf"
           else
@@ -282,7 +287,8 @@ jobs:
           script: |
             const marker = '<!-- regelwerk-preview -->';
             const url = `https://${context.repo.owner}.github.io/${context.repo.repo}/pr-preview/pr-${context.issue.number}/Heldenpfade-Regelwerk-PR-${context.issue.number}.pdf`;
-            const body = `${marker}\n📄 **Regelwerk-Vorschau:** ${url}`;
+            const folder = url.slice(0, url.lastIndexOf("/"));
+            const body = `${marker}\n[Grundregelwerk](${url}) · [Die Schwarze Katze](${folder}/Die-Schwarze-Katze.pdf) · [Die Sturmfelsakademie](${folder}/Die-Sturmfelsakademie.pdf)`;
             const comments = await github.paginate(
               github.rest.issues.listComments,
               {
