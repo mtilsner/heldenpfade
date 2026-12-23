@@ -18,7 +18,7 @@ Für eine Spielrunde braucht ihr das Grundregelwerk und ein Modul.
 - [Die Schwarze Katze](https://mtilsner.github.io/heldenpfade/Die-Schwarze-Katze.pdf)
 - [Die Sturmfelsakademie](https://mtilsner.github.io/heldenpfade/Die-Sturmfelsakademie.pdf)
 
-Die beiden Module nutzen vorläufig gemeinsame Spieltestinhalte. Magie ist optional. Ein Modul kann die Begriffe ändern und abweichende Regeln ausdrücklich festlegen.
+Jedes Modul enthält eigene Fertigkeiten, Rollen, Ausrüstung, Talente, Zauber, Helden und Gegner. Magie ist optional. Ein Modul kann die Begriffe ändern und abweichende Regeln ausdrücklich festlegen.
 
 Dauerhaft archivierte Fassungen stehen unter [GitHub Releases](https://github.com/mtilsner/heldenpfade/releases) bereit. Die PDF wird automatisch aus den LaTeX-Quellen erzeugt und nicht im Repository versioniert.
 
@@ -60,8 +60,7 @@ Regelwerk/
 ├── appendices/     # Anhänge und Nachschlagewerke
 ├── module/
 │   ├── die-schwarze-katze/
-│   ├── die-sturmfelsakademie/
-│   └── spieltest/   # gemeinsam genutzte Inhalte
+│   └── die-sturmfelsakademie/
 ├── die-schwarze-katze.tex
 ├── die-sturmfelsakademie.tex
 ├── assets/         # Bilder, Symbole und weitere Gestaltungselemente
@@ -69,7 +68,7 @@ Regelwerk/
 └── main.tex        # Einstiegspunkt des Regelwerks
 ```
 
-Die drei Einstiegspunkte werden aus Regelwerk/ gebaut. Für einen eigenen Modulkatalog die jeweilige Datei unter module/<modul>/ anlegen und im Einstiegspunkt dieses Moduls anstelle der Spieltestdatei einbinden.
+Die drei Einstiegspunkte werden aus Regelwerk/ gebaut. Neue Inhalte gehören in das Verzeichnis des jeweiligen Moduls und werden nur in dessen Einstiegspunkt eingebunden.
 
 ## Entwicklung
 
